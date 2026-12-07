@@ -15,7 +15,7 @@ This is a C++ program that determines whether a number entered by the user is a 
 
 C++
 
-##Sample Output
+## Sample Output
 
 ### Example 1:
 
