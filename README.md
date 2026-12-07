@@ -1,33 +1,33 @@
-Prime Number Checker
+#Prime Number Checker
 
-About the Project
+##About the Project
 
 This is a C++ program that determines whether a number entered by the user is a prime number or not.
 
-Features
+##Features
 
 - Accepts input from the user.
 - Checks whether a number is prime.
 - Identifies numbers that are not prime.
 - Handles numbers less than or equal to 1.
 
-Programming Language
+##Programming Language
 
 C++
 
-Sample Output
+##Sample Output
 
-Example 1:
+##Example 1:
 
 Enter a number: 7
 7 is a prime number.
 
-Example 2:
+##Example 2:
 
 Enter a number: 9
 9 is not a prime number.
 
-Concepts Used
+##Concepts Used
 
 - Variables
 - Boolean data type
