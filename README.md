@@ -1,4 +1,4 @@
-# Prime Number Checker
+## Prime Number Checker
 
 ## About the Project
 
